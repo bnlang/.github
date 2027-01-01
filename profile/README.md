@@ -1,57 +1,91 @@
-﻿<p align="center">
-  <img src="images/logo.png" alt="Bnlang Logo" width="120" />
+<p align="center">
+  <img src="images/logo.png" alt="Bnlang" width="120" />
 </p>
 
-<h1 align="center">Bnlang – Bangla Programming Language</h1>
+<h1 align="center">Bnlang: Bangla Programming Language</h1>
 
 <p align="center">
-  A dual-language programming language designed to make coding more accessible  
-  in <b>Bangla</b>, and <b>English</b>.
+  Write code in Bangla or English and build fast, memory-safe programs for Windows, Linux,
+  macOS, WebAssembly and microcontrollers.
+</p>
+
+<p align="center">
+  <a href="https://bnlang.dev">bnlang.dev</a> ·
+  <a href="https://bnlang.dev/learn/">Learn</a> ·
+  <a href="https://bnlang.dev/docs/">Docs</a> ·
+  <a href="https://github.com/bnlang/bnl/releases">Download</a>
 </p>
 
 ---
 
-## 🌐 What is Bnlang?
+```
+ফাংশন main() {
+    ধরি নাম = "বাংলা"
+    লাইনলিখুন("হ্যালো, {নাম}!")
+}
+```
 
-**Bnlang** is a **production-ready dual-language programming language** built for Bangladesh and beyond.  
-It bridges the gap between **local language accessibility** and **modern software engineering**.
+```
+function main() {
+    let name = "Bnlang"
+    println("Hello, {name}!")
+}
+```
 
-- ✍️ **Write code in your language** — Bangla, or English.  
-- 🎓 **Educationally driven** — Tailored for students learning Computer Science in their native language.  
-- ⚡ **Modern runtime** — Powered by V8, supporting asynchronous and event-driven architecture.  
-- 📚 **Rich ecosystem** — Includes BPM (package manager), a standard library (IO, HTTP, crypto, text), and developer tools.  
-- 🌍 **Global vision** — While focused on Bangladesh, Bnlang is designed to interoperate with global software stacks.  
+## What is Bnlang?
+
+- **Bangla or English**: every keyword and library name in both languages, in the same file
+  if you like. `bnl translate` turns a file into the other.
+- **Compiled and fast**: native programs, with no virtual machine and no garbage collector.
+- **Memory-safe**: ownership and borrowing free memory when its owner goes away, checked by
+  the compiler.
+- **One tool**: `bnl` builds, runs, tests, formats and manages packages.
+- **Everywhere**: Windows, Linux and macOS, WebAssembly, and microcontrollers such as the
+  Raspberry Pi Pico, STM32, ESP32-C3 and Arduino Uno.
+- **For learning**: students can learn programming in their own language first.
+
+## Get started
+
+Windows (PowerShell):
+
+```
+irm https://bnlang.dev/install.ps1 | iex
+```
+
+Linux and macOS:
+
+```
+curl -fsSL https://bnlang.dev/install.sh | sh
+```
+
+Then:
+
+```
+bnl new hello
+cd hello
+bnl run
+```
+
+## Repositories
+
+| | |
+|---|---|
+| [bnl](https://github.com/bnlang/bnl) | the compiler, the standard library and the docs |
+| [bnl-backend](https://github.com/bnlang/bnl-backend) | the LLVM and LLD builds that bnl uses |
+| [bnlang-website](https://github.com/bnlang/bnlang-website) | [bnlang.dev](https://bnlang.dev): Learn, Docs, downloads and packages |
+
+Editor support: the [Bnlang extension for VS Code](https://marketplace.visualstudio.com/items?itemName=bnlang.bnl-vscode).
+
+## Community
+
+- Report a bug or ask for a feature: [issues](https://github.com/bnlang/bnl/issues)
+- Contributions are welcome: code, library modules, docs and Bangla names. See
+  [CONTRIBUTING.md](https://github.com/bnlang/bnl/blob/main/CONTRIBUTING.md).
 
 ---
-
-### 🎥 Bnlang Keywords
 
 <p align="center">
-  <a href="https://youtu.be/Kya3221v1Y0">
-    <img src="https://img.youtube.com/vi/Kya3221v1Y0/maxresdefault.jpg" width="800">
-  </a>
-</p>
-
-## 🎯 Why Bnlang?
-
-- **Accessibility:** Programming should not be limited by language barriers.  
-- **Education:** Students can learn Computer Science concepts without first mastering English keywords.  
-- **Innovation:** Brings together local culture with global technology.  
-
----
-
-## 🌍 Community & Resources
-
-- 📖 [Official Documentation](https://bnlang.dev)  
-- 💬 [Discussions](https://github.com/bnlang/home/discussions)  
-- 🐞 [Issues](https://github.com/bnlang/home/issues)  
-
----
-
-<p align="center">
-  Made with ❤️ in Bangladesh · Open to the World  
+  Made in Bangladesh, open to the world
   <br />
-  <sub>Created by <a href="https://github.com/zobayerhossainmamun">Mamun</a></sub>
+  <sub>Created by <a href="https://github.com/zobayerhossainmamun">Mamun</a> and the Bnlang authors</sub>
 </p>
-
-
